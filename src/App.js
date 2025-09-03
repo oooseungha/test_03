@@ -44,7 +44,7 @@ function App() {
 
           <Container className="wrap">
             <img src={process.env.PUBLIC_URL + '/images/visual_main_01.jpg'} alt='비주얼 메인' />
-            <h2>베스트 상품</h2>
+            <h2>베스트 제품</h2>
             <Row className="best_box">
               {
                 bests.map((best, index) => {
