@@ -1,0 +1,23 @@
+
+
+.App {
+  text-align: center;
+}
+.App .best_box {
+  border: 1px solid #ccc;
+  background-color: #eee;
+}
+.App .wrap .thumbnail {
+  text-decoration: none;
+  color: black;
+}
+.App .wrap .title {
+  font-weight: bold;
+}
+.App .wrap .desc {
+  font-size: 14px;
+}
+.App .wrap .price {
+  color: blue;
+  text-align: right;
+}
